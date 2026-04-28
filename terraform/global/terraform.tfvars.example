@@ -1,0 +1,18 @@
+aws_region        = "us-east-1"
+hosted_zone_name  = "example.com"
+record_name       = "finops"
+health_check_path = "/"
+
+prod_state_bucket = "my-terraform-state-bucket"
+prod_state_key    = "finops-agentcore/prod/terraform.tfstate"
+prod_state_region = "us-east-1"
+
+dr_state_bucket   = "my-terraform-state-bucket"
+dr_state_key      = "finops-agentcore/dr/terraform.tfstate"
+dr_state_region   = "us-west-2"
+
+tags = {
+  Owner       = "platform-team"
+  CostCenter  = "finops"
+  Application = "finops-agentcore"
+}

@@ -1,0 +1,191 @@
+# =========================================================
+# OS / Editor / Temp
+# =========================================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+# =========================================================
+# Logs
+# =========================================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================================================
+# Environment / Secrets
+# =========================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+secrets/
+*.secret
+*.secrets
+terraform.tfvars
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# =========================================================
+# Terraform
+# =========================================================
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+.terraform.lock.hcl
+
+# Keep this ONLY if you do NOT want to commit the lock file.
+# Recommended in most teams: commit .terraform.lock.hcl
+# If you want to commit it, remove the line above.
+
+# Terraform plan outputs
+*.tfplan
+*.plan
+plan.out
+
+# Local CLI config
+.terraformrc
+terraform.rc
+
+# =========================================================
+# Terragrunt
+# =========================================================
+.terragrunt-cache/
+terragrunt-debug.tfvars.json
+
+# =========================================================
+# Python / FastAPI / Lambda
+# =========================================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+.python-version
+.venv/
+venv/
+env/
+ENV/
+
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+
+dist/
+build/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================================================
+# Node / Next.js
+# =========================================================
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+.next/
+out/
+.vercel/
+turbo/
+.parcel-cache/
+coverage/
+
+# TypeScript
+*.tsbuildinfo
+
+# =========================================================
+# Docker
+# =========================================================
+.docker/
+docker-compose.override.yml
+
+# =========================================================
+# Build / Artifacts / Packages
+# =========================================================
+artifacts/
+tmp/
+temp/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Lambda packaged artifacts
+*.whl
+package/
+packages/
+
+# =========================================================
+# AWS / SAM / Serverless
+# =========================================================
+.aws-sam/
+.serverless/
+
+# Local AWS credentials/config copies
+.aws/
+# Remove the line above if you intentionally keep repo-local AWS config templates
+
+# =========================================================
+# Test / Reports
+# =========================================================
+reports/
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+junit.xml
+failed-only.json
+
+# =========================================================
+# IDE project-specific generated files
+# =========================================================
+.history/
+
+# =========================================================
+# Optional: Ignore local docs / scratch files
+# =========================================================
+*.local
+*.notes
+scratch/

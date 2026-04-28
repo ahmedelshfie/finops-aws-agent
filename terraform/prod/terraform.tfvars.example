@@ -1,0 +1,23 @@
+aws_region                    = "us-east-1"
+project_name                  = "finops-agentcore"
+bedrock_model_id              = "replace-with-a-model-enabled-in-your-account"
+knowledge_base_id             = "kb-xxxxxxxxxx"
+knowledge_base_data_source_id = "DSXXXXXXXX"
+monthly_budget_limit_usd      = 2500
+cloudtrail_log_retention_days = 180
+lambda_log_retention_days     = 30
+runtime_noncurrent_version_expiration_days = 90
+alarm_notification_emails     = ["finops-oncall@example.com"]
+cognito_callback_urls         = ["https://localhost:3000/callback", "https://app.example.com/callback"]
+cognito_logout_urls           = ["https://localhost:3000/logout", "https://app.example.com/logout"]
+cognito_web_scopes            = ["openid", "email", "profile"]
+
+# cognito_domain_prefix  = "finops-prod-auth"
+# amplify_repository_url = "https://github.com/your-org/your-frontend-repo"
+# amplify_oauth_token    = "ghp_xxx"
+
+tags = {
+  Owner       = "platform-team"
+  CostCenter  = "finops"
+  Application = "finops-agentcore"
+}
